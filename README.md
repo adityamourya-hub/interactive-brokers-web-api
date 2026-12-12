@@ -2,7 +2,10 @@ Autonomous Trading Intelligence
 
 An AI-driven trading suite designed for the modern quantitative effort. It bridges Large Language Models (LLMs) with professional-grade execution through a unified, dockerized gateway for **Interactive Brokers (IBKR)**.
 
-![Trading Agent Demo](./ai-agent/agent_history_small.gif)
+![Trading Agent Demo](./ai-agent/agent_history.gif)
+
+*Recording that browser-use saved from a run of `ai-agent/agent.py`: the agent opens a company
+page on Perplexity Finance and works out which data to pull.*
 
 ## 🌟 Key Capabilities
 
