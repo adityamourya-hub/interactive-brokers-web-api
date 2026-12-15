@@ -1,5 +1,10 @@
 Autonomous Trading Intelligence
 
+<!-- portfolio-context -->
+**Research track — Applied research.** Broker connectivity and execution workflow integration for computational finance. [Research index](https://github.com/adityamourya-hub).
+<!-- /portfolio-context -->
+
+
 An AI-driven trading suite designed for the modern quantitative effort. It bridges Large Language Models (LLMs) with professional-grade execution through a unified, dockerized gateway for **Interactive Brokers (IBKR)**.
 
 ![Trading Agent Demo](./ai-agent/agent_history.gif)
